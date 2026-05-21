@@ -1,0 +1,9 @@
+Place your Virello Flooring logo file here as:
+  logo.png
+
+This file is referenced throughout the site in:
+- Navbar (h-12)
+- Footer (h-14)
+- Browser tab favicon (index.html)
+
+Recommended: export your logo as a transparent PNG at 400x200px minimum.
